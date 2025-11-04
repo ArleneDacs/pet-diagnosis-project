@@ -1,0 +1,22 @@
+{
+  "diseases": [
+    {
+      "disease": "Canine Parvovirus",
+      "symptoms": ["vomiting", "diarrhea", "lethargy", "loss of appetite", "fever"],
+      "species": ["dog"],
+      "risk_factors": {"age": {"min": 0, "max": 2}, "vaccination_status": "unvaccinated"}
+    },
+    {
+      "disease": "Feline Upper Respiratory Infection",
+      "symptoms": ["sneezing", "runny nose", "eye discharge", "coughing", "fever"],
+      "species": ["cat"],
+      "risk_factors": {"age": {"min": 0, "max": 1}, "environment": "shelter"}
+    },
+    {
+      "disease": "Kennel Cough",
+      "symptoms": ["coughing", "gagging", "runny nose", "sneezing", "lethargy"],
+      "species": ["dog"],
+      "risk_factors": {"environment": "kennel", "vaccination_status": "unvaccinated"}
+    }
+  ]
+}
